@@ -312,7 +312,7 @@ Currently, I am improving my full-stack skills by building real-world projects a
 
 **GitHub contributions**
 
-<img src="assets/contribution-activity.svg" width="100%" alt="GitHub contribution activity line graph"/>
+<img src="assets/contribution-activity.svg?v=2" width="100%" alt="GitHub contribution activity line graph"/>
 
 <br>
 <!-- 
