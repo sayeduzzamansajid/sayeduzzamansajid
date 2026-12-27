@@ -310,9 +310,9 @@ Currently, I am improving my full-stack skills by building real-world projects a
 
 <div align="center">
 
-**Commit activity**
+**GitHub contributions**
 
-<img src="https://github-readme-activity-graph-sayeduzzaman.vercel.app/graph?username=sayeduzzamansajid&theme=gotham&hide_border=true" width="100%" alt="Activity graph"/>
+<img src="https://ghchart.rshah.org/a371f7/sayeduzzamansajid" width="100%" alt="GitHub contribution chart"/>
 
 <br>
 <!-- 
