@@ -28,7 +28,7 @@ const grid = Array.from({ length: 6 }, (_, index) => {
   const value = maximum * index / 5;
   return `<line x1="${left}" y1="${y(value)}" x2="${width - right}" y2="${y(value)}" stroke="#30363d" stroke-dasharray="2 3"/><text x="${left - 9}" y="${y(value) + 4}" text-anchor="end" fill="#8b949e" font-size="11">${Math.round(value)}</text>`;
 }).join('');
-const labels = days.map((date, index) => index % 3 === 0 || index === 30 ? `<text x="${x(index)}" y="${height - 17}" text-anchor="middle" fill="#8b949e" font-size="10">${date.slice(5)}</text>` : '').join('');
+const labels = days.map((date, index) => `<text x="${x(index)}" y="${height - 17}" text-anchor="middle" fill="#8b949e" font-size="10">${index + 1}</text>`).join('');
 const dots = values.map((value, index) => `<circle cx="${x(index)}" cy="${y(value)}" r="3" fill="#d8b4fe"><title>${days[index]}: ${value} contributions</title></circle>`).join('');
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="GitHub contributions over the past 31 days">
 <rect width="100%" height="100%" rx="12" fill="#0d1117"/>
