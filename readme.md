@@ -48,7 +48,7 @@
   <a href="https://codeforces.com/profile/sayeduzzaman_sajid">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white"/>
   </a>
-  <a href="https://v0-sayeduzzaman-sajid.vercel.app/">
+  <a href="https://sayeduzzaman-sajid.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-4B5563?style=flat-square&logo=vercel&logoColor=white"/>
   </a>
  <br/>
